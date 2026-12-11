@@ -1,8 +1,10 @@
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
 function App() {
   return (
    <BrowserRouter>
+     <Link to="/">Home</Link>
+     <Link to="/about">About</Link>
      <Routes>
        <Route path='/home' element={<Home />}/>
        <Route path='/about' element={<About />}/>
