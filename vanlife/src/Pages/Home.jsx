@@ -1,4 +1,5 @@
 import heroBg from '../assets/image54.png'
+import Footer from '../components/Footer'
 
 export default function Home() {
   return (
@@ -10,9 +11,8 @@ export default function Home() {
         <p className='text-white text-[55px] w-400 mt-10'>Add adventure to your life by joining the #vanlife movement. Rent the perfect van to make your perfect road trip.</p>
         <button className='bg-[#FF8C38] text-orange text-white text-2xl h-15 rounded-xl w-400 mt-25'>Find your van</button>
       </div>
-      <footer className='h-40 flex items-center justify-center text-2xl bg-[#252525] text-[#AAAAAA]'>&copy;2026 #VANLIFE</footer>
+     <Footer />
     </main>
 
-    
   )
 }
