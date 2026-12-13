@@ -1,32 +1,20 @@
-import { createRoot } from 'react-dom/client'
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Van from './Pages/Van';
+import About from './Pages/About'
+import Home from './Pages/Home';
+import Navbar from './components/Navbar';
+
 function App() {
   return (
-   <BrowserRouter>
-     <Link to="/">Home</Link>
-     <Link to="/about">About</Link>
-     <Routes>
-       <Route path='/home' element={<Home />}/>
-       <Route path='/about' element={<About />}/>
-      </Routes>
-   </BrowserRouter>
-  )
- 
-}
-
-function Home() {
-  return (
-    <h1>Home page</h1>
+    <BrowserRouter>
+        <Navbar />
+        <Routes>
+          <Route path='/' element={<Home />}>Home</Route>
+          <Route path='/about' element={<About />}>About</Route>
+          <Route path='/van' element={<Van />}>Van</Route>
+        </Routes>
+      </BrowserRouter>
   )
 }
 
-function About() {
-  return (
-    <h1>About page</h1>
-  )
-}
-
-createRoot(document.getElementById('root')).render(
-  <App />
-);
 export default App;
