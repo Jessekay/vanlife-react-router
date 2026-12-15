@@ -1,7 +1,43 @@
+import '../server.js';
+import { useEffect, useState } from "react"
+import { Link } from 'react-router-dom';
+
+
 export default function Van() {
+
+const [vans, setVan] = useState([]);
+
+  useEffect(() => {
+    fetch('/api/vans')
+    .then(res => res.json())
+    .then(data => setVan(data.vans))
+  }, [])
+
+const vanElements = vans.map(van => (
+    <div key={van.id} className='gap-2'>
+      <img src={van.imageUrl} className='w-160 aspect-square object-cover rounded-md'/>
+      <div className=''>
+        <h3>
+          {van.name}
+        </h3>
+        <p>${van.price} <span>/day</span></p>
+      </div>
+      <i className='selected'>{van.type}</i>
+    </div>
+ 
+))
+
   return (
-    <main>
-      <h1>van goes</h1>
-    </main>
+    <div>
+      <h1 className='font-bold text-6xl ml-50'>Explore our van options</h1>
+      <div className='flex'>
+        <Link className='bg-[#FFEAD0]'>Simple</Link>
+        <Link className='bg-[#FFEAD0]'>Luxury</Link>
+        <Link className='bg-[#FFEAD0]'>Rugged</Link>
+      </div>
+      <div className='grid grid-cols-2 justify-center items-center p-20 ml-30 gap-6'>
+        {vanElements}
+      </div>
+    </div>
   )
 }
