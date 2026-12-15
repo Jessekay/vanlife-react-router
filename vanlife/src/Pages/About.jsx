@@ -1,5 +1,4 @@
 import vanImage from '../assets/image55.png'
-import Footer from '../components/Footer'
 
 export default function About() {
   return (
@@ -21,7 +20,6 @@ export default function About() {
         <p className='text-[40px]'>Your van is ready.</p>
         <button className='bg-black text-white w-74 h-19 mt-6 rounded-xl text-[20px]'>Explore our vans</button>
       </div>
-      <Footer />
     </main>
   )
 }

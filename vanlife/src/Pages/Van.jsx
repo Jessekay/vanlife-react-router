@@ -2,7 +2,6 @@ import '../server.js';
 import { useEffect, useState } from "react"
 import { Link } from 'react-router-dom';
 
-
 export default function Van() {
 
 const [vans, setVan] = useState([]);
@@ -29,7 +28,7 @@ const vanElements = vans.map(van => (
 ))
 
   return (
-    <div>
+    <div className='pb-16'>
       <h1 className='font-bold text-6xl ml-50'>Explore our van options</h1>
       <div className='flex gap-5'>
         <Link className='bg-[#FFEAD0]'>Simple</Link>

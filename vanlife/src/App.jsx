@@ -3,19 +3,25 @@ import Van from './Pages/Van';
 import About from './Pages/About'
 import Home from './Pages/Home';
 import Navbar from './components/Navbar';
+import Footer from './components/Footer';
 import VanDetails from './Pages/VanDetails';
 
 function App() {
   return (
     <BrowserRouter>
+      <div className="min-h-screen flex flex-col">
         <Navbar />
-        <Routes>
-          <Route path='/' element={<Home />}>Home</Route>
-          <Route path='/about' element={<About />}>About</Route>
-          <Route path='/vans' element={<Van />}>Van</Route>
-          <Route path='/vans/:id' element={<VanDetails />}>VanDetails</Route>
-        </Routes>
-      </BrowserRouter>
+        <div className="flex-1 flex flex-col">
+          <Routes>
+            <Route path='/' element={<Home />}>Home</Route>
+            <Route path='/about' element={<About />}>About</Route>
+            <Route path='/vans' element={<Van />}>Van</Route>
+            <Route path='/vans/:id' element={<VanDetails />}>VanDetails</Route>
+          </Routes>
+        </div>
+        <Footer />
+      </div>
+    </BrowserRouter>
   )
 }
 

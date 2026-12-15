@@ -13,7 +13,7 @@ export default function VanDetails() {
   }, [params.id])
 
   return (
-    <div className="bg-[#FFF7ED] min-h-screen px-6 sm:px-12 py-10">
+    <div className="flex-1 bg-[#FFF7ED] px-6 sm:px-12 py-12">
       <div className="max-w-2xl mx-auto">
         {van ? (
           <div className="flex flex-col text-[#161616]">
