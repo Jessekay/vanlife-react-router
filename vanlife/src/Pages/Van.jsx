@@ -14,17 +14,18 @@ const [vans, setVan] = useState([]);
   }, [])
 
 const vanElements = vans.map(van => (
-    <div key={van.id} className='gap-2'>
-      <img src={van.imageUrl} className='w-160 aspect-square object-cover rounded-md'/>
-      <div className=''>
-        <h3>
-          {van.name}
-        </h3>
-        <p>${van.price} <span>/day</span></p>
-      </div>
-      <i className='selected'>{van.type}</i>
+    <div key={van.id}>
+      <Link to={`/vans/${van.id}`}>
+        <img src={van.imageUrl} className='w-160 aspect-square object-cover rounded-md'/>
+        <div className=''>
+          <h3>
+            {van.name}
+          </h3>
+          <p>${van.price} <span>/day</span></p>
+        </div>
+        <i className='selected'>{van.type}</i>
+      </Link>
     </div>
- 
 ))
 
   return (
@@ -35,7 +36,7 @@ const vanElements = vans.map(van => (
         <Link className='bg-[#FFEAD0]'>Luxury</Link>
         <Link className='bg-[#FFEAD0]'>Rugged</Link>
       </div>
-      <div className='grid grid-cols-2 justify-center items-center p-20 ml-30 gap-6'>
+      <div className='grid grid-cols-2 justify-center items-center mt-26 ml-40 gap-6'>
         {vanElements}
       </div>
     </div>

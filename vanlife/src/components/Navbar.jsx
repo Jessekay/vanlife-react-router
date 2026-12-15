@@ -11,11 +11,11 @@ export default function Navbar() {
                      focus:underline
                    text-black 
                    not-focus:text-gray-500">About</Link></li>
-                  <li><Link to='/van' className="
+                  <li><Link to='/vans' className="
                      focus:underline
                    text-black
                    not-focus:text-gray-500
-                  ">Van</Link></li>
+                  ">Vans</Link></li>
                 </ul>
               </nav>
       </header>
