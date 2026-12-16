@@ -7,6 +7,10 @@ export default function Navbar() {
                 <Link to='/' className="font-bold text-2xl focus:underline">#VANLIFE</Link>
       
                 <ul className="flex gap-6 font-semibold text-gray-500">
+                  <li><Link to='/hosts' className="
+                     focus:underline
+                   text-black 
+                   not-focus:text-gray-500">Hosts</Link></li>
                   <li><Link to='/about' className="
                      focus:underline
                    text-black 
