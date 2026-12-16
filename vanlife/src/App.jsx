@@ -8,6 +8,7 @@ import Layout from './components/Layout';
 import Dashboard from './Pages/Host/Dashboard';
 import Income from './Pages/Host/Income';
 import Reviews from './Pages/Host/Reviews';
+import HostLayout from './components/HostLayout';
 
 function App() {
   return (
@@ -21,9 +22,9 @@ function App() {
               <Route path='/vans' element={<Van />} />
               <Route path='/vans/:id' element={<VanDetails />} />
 
-              <Route path='/host' element={<Dashboard />}>
+              <Route path='/host' element={<HostLayout />}>
                 <Route path='/host/income' element={<Income />}/>
-                <Route path='/host/review' element={<Reviews />}/>
+                <Route path='/host/reviews' element={<Reviews />}/>
               </Route>
 
             </Route>
