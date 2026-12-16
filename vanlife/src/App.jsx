@@ -2,7 +2,6 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Van from './Pages/Van';
 import About from './Pages/About'
 import Home from './Pages/Home';
-import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import VanDetails from './Pages/VanDetails';
 
@@ -10,7 +9,6 @@ function App() {
   return (
     <BrowserRouter>
       <div className="min-h-screen flex flex-col">
-        <Navbar />
         <div className="flex-1 flex flex-col">
           <Routes>
             <Route path='/' element={<Home />}>Home</Route>

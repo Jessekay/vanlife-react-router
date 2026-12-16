@@ -1,5 +1,6 @@
 import { useParams } from "react-router-dom"
 import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 export default function VanDetails() {
 
@@ -17,6 +18,7 @@ export default function VanDetails() {
       <div className="max-w-2xl mx-auto">
         {van ? (
           <div className="flex flex-col text-[#161616]">
+          <Link to="/vans" className="underline">Back to all vans</Link>
             <img
               className="w-full aspect-square object-cover rounded-md mb-8"
               src={van.imageUrl}

@@ -3,7 +3,7 @@ import heroBg from '../assets/image54.png'
 export default function Home() {
   return (
     <main>
-      <div className="flex flex-col h-220 bg-cover bg-center items-center justify-center"
+      <div className="flex flex-col h-271 bg-cover bg-center items-center justify-center"
            style={{backgroundImage: `url(${heroBg})`}}
       >
         <h1 className="font-bold text-[120px] text-white w-400">You got the travel plans, we got the travel vans.</h1>

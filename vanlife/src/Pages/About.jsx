@@ -15,7 +15,7 @@ export default function About() {
       <p className='w-230 text-[30px] mt-5'>Our team is full of vanlife enthusiasts who know firsthand the magic of touring the world on 4 wheels.</p>
       </div>
 
-      <div className='flex flex-col p-20 bg-[#FFCC8D] h-90 w-230 ml-118 mt-25 rounded-xl mb-20 font-bold'>
+      <div className='flex flex-col p-20 bg-[#FFCC8D] h-90 w-230 ml-200 mt-25 rounded-xl mb-20 font-bold'>
         <p className='text-[40px]'>Your destination is waiting.</p>
         <p className='text-[40px]'>Your van is ready.</p>
         <button className='bg-black text-white w-74 h-19 mt-6 rounded-xl text-[20px]'>Explore our vans</button>
