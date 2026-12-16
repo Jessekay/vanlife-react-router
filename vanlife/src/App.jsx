@@ -7,6 +7,7 @@ import VanDetails from './Pages/VanDetails';
 import Layout from './components/Layout';
 import Dashboard from './Pages/Hosts/Dashboard';
 import Income from './Pages/Hosts/Income';
+import Reviews from './Pages/Hosts/Reviews';
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
               <Route path='/vans/:id' element={<VanDetails />} />
               <Route path='/dashboard' element={<Dashboard />} />
               <Route path='/income' element={<Income />}/>
+              <Route path='/review' element={<Reviews />}/>
             </Route>
           </Routes>
         </div>
