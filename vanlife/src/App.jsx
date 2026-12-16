@@ -4,6 +4,7 @@ import About from './Pages/About'
 import Home from './Pages/Home';
 import Footer from './components/Footer';
 import VanDetails from './Pages/VanDetails';
+import Layout from './components/Layout';
 
 function App() {
   return (
@@ -11,10 +12,12 @@ function App() {
       <div className="min-h-screen flex flex-col">
         <div className="flex-1 flex flex-col">
           <Routes>
-            <Route path='/' element={<Home />}>Home</Route>
-            <Route path='/about' element={<About />}>About</Route>
-            <Route path='/vans' element={<Van />}>Van</Route>
-            <Route path='/vans/:id' element={<VanDetails />}>VanDetails</Route>
+            <Route element={<Layout />}>
+              <Route path='/' element={<Home />}>Home</Route>
+              <Route path='/about' element={<About />}>About</Route>
+              <Route path='/vans' element={<Van />}>Van</Route>
+              <Route path='/vans/:id' element={<VanDetails />}>VanDetails</Route>
+            </Route>
           </Routes>
         </div>
         <Footer />
