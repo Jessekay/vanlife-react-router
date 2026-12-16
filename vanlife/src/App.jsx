@@ -20,9 +20,12 @@ function App() {
               <Route path='/about' element={<About />} />
               <Route path='/vans' element={<Van />} />
               <Route path='/vans/:id' element={<VanDetails />} />
-              <Route path='/host' element={<Dashboard />} />
-              <Route path='/host/income' element={<Income />}/>
-              <Route path='/host/review' element={<Reviews />}/>
+
+              <Route path='/host' element={<Dashboard />}>
+                <Route path='/host/income' element={<Income />}/>
+                <Route path='/host/review' element={<Reviews />}/>
+              </Route>
+
             </Route>
           </Routes>
         </div>
