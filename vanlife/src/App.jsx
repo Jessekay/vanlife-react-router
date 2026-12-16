@@ -5,9 +5,9 @@ import Home from './Pages/Home';
 import Footer from './components/Footer';
 import VanDetails from './Pages/VanDetails';
 import Layout from './components/Layout';
-import Dashboard from './Pages/Hosts/Dashboard';
-import Income from './Pages/Hosts/Income';
-import Reviews from './Pages/Hosts/Reviews';
+import Dashboard from './Pages/Host/Dashboard';
+import Income from './Pages/Host/Income';
+import Reviews from './Pages/Host/Reviews';
 
 function App() {
   return (
@@ -20,9 +20,9 @@ function App() {
               <Route path='/about' element={<About />} />
               <Route path='/vans' element={<Van />} />
               <Route path='/vans/:id' element={<VanDetails />} />
-              <Route path='/Hosts/dashboard' element={<Dashboard />} />
-              <Route path='/Hosts/income' element={<Income />}/>
-              <Route path='/Hosts/review' element={<Reviews />}/>
+              <Route path='/host' element={<Dashboard />} />
+              <Route path='/host/income' element={<Income />}/>
+              <Route path='/host/review' element={<Reviews />}/>
             </Route>
           </Routes>
         </div>
