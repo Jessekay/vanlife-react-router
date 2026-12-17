@@ -1,4 +1,4 @@
-import { Link, Outlet } from "react-router-dom"
+import { NavLink, Outlet } from "react-router-dom"
 
 export default function HostLayout() {
   return (
@@ -6,26 +6,13 @@ export default function HostLayout() {
       <header className="text-2xl ">
               <nav className="flex justify-between p-10">          
                 <ul className="flex gap-6 font-semibold text-gray-500">
-                  <li><Link to='/host' className="
-                      focus:underline
-                    text-black 
-                    not-focus:text-gray-500">Dashboard</Link></li>
+                  <li><NavLink to='/host' className= {({isActive}) => isActive ? "focus:underline text-black not-focus:text-gray-500" : null}>Dashboard</NavLink></li>
 
-                  <li><Link to='/host/income' className="
-                      focus:underline
-                    text-black 
-                    not-focus:text-gray-500">Income</Link></li>
+                  <li><NavLink to='/host/income' className={({isActive}) => isActive ? "focus:underline text-black not-focus:text-gray-500" : null}>Income</NavLink></li>
 
-                  <li><Link to='/vans' className="
-                      focus:underline
-                    text-black
-                    not-focus:text-gray-500
-                  ">Vans</Link></li>
+                  <li><NavLink to='/vans' className={({isActive}) => isActive ? "focus:underline text-black not-focus:text-gray-500" : null }>Vans</NavLink></li>
 
-                  <li><Link to='/host/reviews' className="
-                      focus:underline
-                    text-black 
-                    not-focus:text-gray-500">Reviews</Link></li>
+                  <li><NavLink to='/host/reviews' className={({isActive}) => isActive ? "focus:underline text-black not-focus:text-gray-500" : null}>Reviews</NavLink></li>
                 </ul>
               </nav>
       </header>
