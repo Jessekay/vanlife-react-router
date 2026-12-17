@@ -2,7 +2,6 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Van from './Pages/Van';
 import About from './Pages/About'
 import Home from './Pages/Home';
-import Footer from './components/Footer';
 import VanDetails from './Pages/VanDetails';
 import Layout from './components/Layout';
 import Dashboard from './Pages/Host/Dashboard';
@@ -35,7 +34,6 @@ function App() {
             </Route>
           </Routes>
         </div>
-        <Footer />
       </div>
     </BrowserRouter>
   )
